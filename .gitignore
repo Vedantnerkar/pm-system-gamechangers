@@ -17,3 +17,15 @@ __pycache__/
 .idea/
 .DS_Store
 Thumbs.db
+
+
+.env
+backend/.env
+frontend/.env
+backend/.venv/
+backend/uploads/
+backend/logs/
+frontend/node_modules/
+frontend/dist/
+__pycache__/
+*.pyc
